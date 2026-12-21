@@ -8,7 +8,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $hasColorInMind = $_POST['hasColorInMind'];
     $color = isset($_POST['color']) ? $_POST['color'] : '';
 
-    $apiKey = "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";
+    $apiKey = getenv('OPENAI_API_KEY') ?: '';
 
     // Función para manejar las llamadas a la API
     function call_openai_api($url, $data, $apiKey) {
