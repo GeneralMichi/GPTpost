@@ -232,7 +232,7 @@
         const minimalistDesign = document.getElementById('minimalistDesign').value;
         const hasColorInMind = document.getElementById('hasColorInMind').value;
         const color = document.getElementById('color').value;
-        const apiKey = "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";
+        const apiKey = "REPLACE_WITH_BACKEND_PROXY_OR_ENV_KEY"; // Never expose real API keys in client-side code
 
         try {
             // Llamada a la API de OpenAI GPT-4
